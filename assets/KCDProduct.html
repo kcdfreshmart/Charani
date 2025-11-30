@@ -21,11 +21,45 @@
         padding-top: 30px;
     }
 
+   .products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* TABLETS (768px and below) → 2 columns */
+@media (max-width: 768px) {
     .products {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
     }
+
+    .item img {
+        height: 200px;
+    }
+}
+
+/* MOBILE (480px and below) → 1 column */
+@media (max-width: 480px) {
+    .products {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 15px;
+    }
+
+    .item img {
+        height: 220px;
+    }
+
+    .btns {
+        flex-direction: column;
+    }
+
+    .btns button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
 
     .item {
         background: white;
